@@ -1,0 +1,168 @@
+<?xml version='1.0' encoding='utf-8'?>
+<gexf xmlns="http://www.gexf.net/1.2draft" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.gexf.net/1.2draft http://www.gexf.net/1.2draft/gexf.xsd" version="1.2">
+  <meta lastmodifieddate="2026-01-18">
+    <creator>NetworkX 3.6.1</creator>
+  </meta>
+  <graph defaultedgetype="directed" mode="static" name="">
+    <attributes mode="static" class="edge">
+      <attribute id="2" title="step" type="long" />
+    </attributes>
+    <attributes mode="static" class="node">
+      <attribute id="0" title="title" type="string" />
+      <attribute id="1" title="step" type="long" />
+    </attributes>
+    <nodes>
+      <node id="https://www.youtube.com/watch?v=6cXFhrNGcVA" label="https://www.youtube.com/watch?v=6cXFhrNGcVA">
+        <attvalues>
+          <attvalue for="0" value="NEW EPISODE 🍓 Berry Naughty 🧺 (Episode 87) 🍓 Masha and the Bear 2023 15 minutes" />
+          <attvalue for="1" value="0" />
+        </attvalues>
+      </node>
+      <node id="https://www.youtube.com/watch?v=gw2EYWXniZI" label="https://www.youtube.com/watch?v=gw2EYWXniZI">
+        <attvalues>
+          <attvalue for="0" value="NEW EPISODE 🐻‍❄️ The Mystery Guest 🫙🍓 (Episode 101) ❄️☃️ Masha and the Bear 2024 15 minutes" />
+          <attvalue for="1" value="1" />
+        </attvalues>
+      </node>
+      <node id="https://www.youtube.com/watch?v=RM0wgDe6AlA" label="https://www.youtube.com/watch?v=RM0wgDe6AlA">
+        <attvalues>
+          <attvalue for="0" value="Diana Pretend Play with new Toy Cars 13 minutes, 43 seconds" />
+          <attvalue for="1" value="2" />
+        </attvalues>
+      </node>
+      <node id="https://www.youtube.com/watch?v=ExjBnfuPHBw" label="https://www.youtube.com/watch?v=ExjBnfuPHBw">
+        <attvalues>
+          <attvalue for="0" value="Diana and Toys from Goldfish 10 minutes, 6 seconds" />
+          <attvalue for="1" value="3" />
+        </attvalues>
+      </node>
+      <node id="https://www.youtube.com/watch?v=yWUkN4wyB0s" label="https://www.youtube.com/watch?v=yWUkN4wyB0s">
+        <attvalues>
+          <attvalue for="0" value="Nastya and dad staged a dance competition 30 minutes" />
+          <attvalue for="1" value="4" />
+        </attvalues>
+      </node>
+      <node id="https://www.youtube.com/watch?v=TCrjPGiJn5g" label="https://www.youtube.com/watch?v=TCrjPGiJn5g">
+        <attvalues>
+          <attvalue for="0" value="Barbie and Ken Adventure with Maria! 🎀👱‍♀️👦✨ 23 minutes" />
+          <attvalue for="1" value="5" />
+        </attvalues>
+      </node>
+      <node id="https://www.youtube.com/watch?v=R0-DnwB765U" label="https://www.youtube.com/watch?v=R0-DnwB765U">
+        <attvalues>
+          <attvalue for="0" value="Roots 16 minutes" />
+          <attvalue for="1" value="6" />
+        </attvalues>
+      </node>
+      <node id="https://www.youtube.com/watch?v=frYSLiq0g6c&amp;pp=0gcJCR0AztywvtLA" label="https://www.youtube.com/watch?v=frYSLiq0g6c&amp;pp=0gcJCR0AztywvtLA">
+        <attvalues>
+          <attvalue for="0" value="YouTube Channel Link: Dokończenie filmu p.t. Pierwiastki" />
+          <attvalue for="1" value="7" />
+        </attvalues>
+      </node>
+      <node id="https://www.youtube.com/watch?v=pzjYgB_NQS8" label="https://www.youtube.com/watch?v=pzjYgB_NQS8">
+        <attvalues>
+          <attvalue for="0" value="Build Amazing Pink Piggy House with Underground Pool for Three Little Pigs | DIY Miniature House 12 minutes, 49 seconds" />
+          <attvalue for="1" value="8" />
+        </attvalues>
+      </node>
+      <node id="https://www.youtube.com/watch?v=y6Fo4i_pLyc" label="https://www.youtube.com/watch?v=y6Fo4i_pLyc">
+        <attvalues>
+          <attvalue for="0" value="Toy Learning Video for Toddlers - Learn Spanish Colors, Shapes, and Numbers with a Birthday Cake! 10 minutes, 1 second" />
+          <attvalue for="1" value="9" />
+        </attvalues>
+      </node>
+      <node id="https://www.youtube.com/watch?v=G6L5YzyyLxw" label="https://www.youtube.com/watch?v=G6L5YzyyLxw">
+        <attvalues>
+          <attvalue for="0" value="Cookie Monster Missing Numbers Educational Video for Toddlers! 10 minutes, 33 seconds" />
+          <attvalue for="1" value="10" />
+        </attvalues>
+      </node>
+      <node id="https://www.youtube.com/watch?v=xECulSJhxj8" label="https://www.youtube.com/watch?v=xECulSJhxj8">
+        <attvalues>
+          <attvalue for="0" value="나스티아와바다 동물 장난감으로 바닷가 모험! 재미 모험 에 이 해변 5 minutes, 53 seconds" />
+          <attvalue for="1" value="11" />
+        </attvalues>
+      </node>
+      <node id="https://www.youtube.com/watch?v=8LLqEnP26vM" label="https://www.youtube.com/watch?v=8LLqEnP26vM">
+        <attvalues>
+          <attvalue for="0" value="Nastya와 아빠 놀라움으로 풍선 터지는 3 minutes, 18 seconds" />
+          <attvalue for="1" value="12" />
+        </attvalues>
+      </node>
+      <node id="https://www.youtube.com/watch?v=ZiP3A9HkzbI" label="https://www.youtube.com/watch?v=ZiP3A9HkzbI">
+        <attvalues>
+          <attvalue for="0" value="Nastya와 아빠는 셀카 박물관에서 노는 척 4 minutes, 1 second" />
+          <attvalue for="1" value="13" />
+        </attvalues>
+      </node>
+    </nodes>
+    <edges>
+      <edge source="https://www.youtube.com/watch?v=6cXFhrNGcVA" target="https://www.youtube.com/watch?v=gw2EYWXniZI" id="0">
+        <attvalues>
+          <attvalue for="2" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="https://www.youtube.com/watch?v=gw2EYWXniZI" target="https://www.youtube.com/watch?v=RM0wgDe6AlA" id="1">
+        <attvalues>
+          <attvalue for="2" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="https://www.youtube.com/watch?v=RM0wgDe6AlA" target="https://www.youtube.com/watch?v=ExjBnfuPHBw" id="2">
+        <attvalues>
+          <attvalue for="2" value="2" />
+        </attvalues>
+      </edge>
+      <edge source="https://www.youtube.com/watch?v=ExjBnfuPHBw" target="https://www.youtube.com/watch?v=yWUkN4wyB0s" id="3">
+        <attvalues>
+          <attvalue for="2" value="3" />
+        </attvalues>
+      </edge>
+      <edge source="https://www.youtube.com/watch?v=yWUkN4wyB0s" target="https://www.youtube.com/watch?v=TCrjPGiJn5g" id="4">
+        <attvalues>
+          <attvalue for="2" value="4" />
+        </attvalues>
+      </edge>
+      <edge source="https://www.youtube.com/watch?v=TCrjPGiJn5g" target="https://www.youtube.com/watch?v=R0-DnwB765U" id="5">
+        <attvalues>
+          <attvalue for="2" value="5" />
+        </attvalues>
+      </edge>
+      <edge source="https://www.youtube.com/watch?v=R0-DnwB765U" target="https://www.youtube.com/watch?v=frYSLiq0g6c&amp;pp=0gcJCR0AztywvtLA" id="6">
+        <attvalues>
+          <attvalue for="2" value="6" />
+        </attvalues>
+      </edge>
+      <edge source="https://www.youtube.com/watch?v=frYSLiq0g6c&amp;pp=0gcJCR0AztywvtLA" target="https://www.youtube.com/watch?v=pzjYgB_NQS8" id="7">
+        <attvalues>
+          <attvalue for="2" value="7" />
+        </attvalues>
+      </edge>
+      <edge source="https://www.youtube.com/watch?v=pzjYgB_NQS8" target="https://www.youtube.com/watch?v=y6Fo4i_pLyc" id="8">
+        <attvalues>
+          <attvalue for="2" value="8" />
+        </attvalues>
+      </edge>
+      <edge source="https://www.youtube.com/watch?v=y6Fo4i_pLyc" target="https://www.youtube.com/watch?v=G6L5YzyyLxw" id="9">
+        <attvalues>
+          <attvalue for="2" value="9" />
+        </attvalues>
+      </edge>
+      <edge source="https://www.youtube.com/watch?v=G6L5YzyyLxw" target="https://www.youtube.com/watch?v=xECulSJhxj8" id="10">
+        <attvalues>
+          <attvalue for="2" value="10" />
+        </attvalues>
+      </edge>
+      <edge source="https://www.youtube.com/watch?v=xECulSJhxj8" target="https://www.youtube.com/watch?v=8LLqEnP26vM" id="11">
+        <attvalues>
+          <attvalue for="2" value="11" />
+        </attvalues>
+      </edge>
+      <edge source="https://www.youtube.com/watch?v=8LLqEnP26vM" target="https://www.youtube.com/watch?v=ZiP3A9HkzbI" id="12">
+        <attvalues>
+          <attvalue for="2" value="12" />
+        </attvalues>
+      </edge>
+    </edges>
+  </graph>
+</gexf>
