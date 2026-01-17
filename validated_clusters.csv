@@ -1,0 +1,6 @@
+cluster_id,consensus,subjectivity,label
+0,0.0,0.0,Benign Cluster
+1,0.13,0.09,Benign Cluster
+2,0.33,0.5,Benign Cluster
+3,0.2,0.27,Benign Cluster
+4,0.17,0.15,Benign Cluster
