@@ -25,5 +25,11 @@ subprocess.run(
     check=True
 )
 
+print("▶ Phase 4: Running ECI risk analysis...")
+subprocess.run(
+    [sys.executable, PROJECT_DIR / "eci_analyzer.py"],
+    check=True
+)
+
 print("✅ Pipeline completed successfully")
 print("📁 Output file: SBERT-Application-main/output/validated_clusters.csv")

@@ -13,7 +13,6 @@ class EchoChamberAnalyzer:
         print("Loading SBERT model...")
         self.model = SentenceTransformer(model_name)
         print("SBERT ready\n")
-
         self.df = None
         self.embeddings = None
 
@@ -38,8 +37,17 @@ class EchoChamberAnalyzer:
         print(f"Embedding shape: {self.embeddings.shape}\n")
         return self.embeddings
 
-    def cluster_videos(self, n_clusters=5):
+    def cluster_videos(self, n_clusters=None):
         print("Clustering videos...")
+
+        # 🔁 ADAPTIVE CLUSTER COUNT
+        if n_clusters is None:
+            n_clusters = max(
+                2,                          # KMeans minimum
+                min(10, len(self.df) // 3)  # scale with data size
+            )
+
+        print(f"Using {n_clusters} semantic clusters")
 
         kmeans = KMeans(
             n_clusters=n_clusters,
@@ -57,6 +65,7 @@ class EchoChamberAnalyzer:
         )
 
         return self.df["cluster"]
+
 
     def visualize_clusters(self, save_path):
         print("Generating 2D cluster visualization...")
@@ -97,6 +106,18 @@ class EchoChamberAnalyzer:
         pca = PCA(n_components=2, random_state=42)
         points_2d = pca.fit_transform(self.embeddings)
 
+        # SEMANTIC DRIFT FROM SEED
+        seed_embedding = self.embeddings[0]
+
+        semantic_drift = []
+        for i in range(len(self.embeddings)):
+            sim = cosine_similarity(
+                self.embeddings[i].reshape(1, -1),
+                seed_embedding.reshape(1, -1)
+            )[0][0]
+            drift = 1 - sim
+            semantic_drift.append(drift)
+
         # Similarity to previous recommendation
         sim_to_prev = [0.0]
         for i in range(1, len(self.embeddings)):
@@ -126,7 +147,9 @@ class EchoChamberAnalyzer:
         dataset["sim_to_centroid"] = sim_to_centroid
         dataset["cluster_size"] = cluster_sizes
 
+        dataset["semantic_drift"] = semantic_drift
         dataset.to_csv(save_path, index=False)
+        
 
         print(f"SBERT dataset saved to {save_path}\n")
         return dataset
@@ -167,3 +190,16 @@ class EchoChamberAnalyzer:
             "intra_similarity": round(float(similarity), 3),
             "global_isolation": round(float(isolation), 3)
         }
+
+    def plot_semantic_drift(self, save_path):
+        drift = self.df["semantic_drift"]
+
+        plt.figure(figsize=(10, 5))
+        plt.plot(range(len(drift)), drift, marker='o')
+        plt.xlabel("Recommendation Step")
+        plt.ylabel("Semantic Drift from Seed")
+        plt.title("Semantic Drift Over Recommendation Walk")
+        plt.grid(True)
+        plt.savefig(save_path, dpi=300)
+        plt.close()
+

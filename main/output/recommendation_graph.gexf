@@ -1,166 +1,281 @@
 <?xml version='1.0' encoding='utf-8'?>
 <gexf xmlns="http://www.gexf.net/1.2draft" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.gexf.net/1.2draft http://www.gexf.net/1.2draft/gexf.xsd" version="1.2">
-  <meta lastmodifieddate="2026-01-18">
+  <meta lastmodifieddate="2026-01-21">
     <creator>NetworkX 3.6.1</creator>
   </meta>
   <graph defaultedgetype="directed" mode="static" name="">
     <attributes mode="static" class="edge">
-      <attribute id="2" title="step" type="long" />
+      <attribute id="3" title="step" type="long" />
     </attributes>
     <attributes mode="static" class="node">
       <attribute id="0" title="title" type="string" />
       <attribute id="1" title="step" type="long" />
+      <attribute id="2" title="cluster" type="long" />
     </attributes>
     <nodes>
-      <node id="https://www.youtube.com/watch?v=6cXFhrNGcVA" label="https://www.youtube.com/watch?v=6cXFhrNGcVA">
+      <node id="https://www.youtube.com/watch?v=AEiL_5h14pY" label="https://www.youtube.com/watch?v=AEiL_5h14pY">
         <attvalues>
-          <attvalue for="0" value="NEW EPISODE 🍓 Berry Naughty 🧺 (Episode 87) 🍓 Masha and the Bear 2023 15 minutes" />
+          <attvalue for="0" value="‘God gave us Israel, all of it’ | Along the Green Line: episode 1 16 minutes" />
           <attvalue for="1" value="0" />
+          <attvalue for="2" value="3" />
         </attvalues>
       </node>
-      <node id="https://www.youtube.com/watch?v=gw2EYWXniZI" label="https://www.youtube.com/watch?v=gw2EYWXniZI">
+      <node id="https://www.youtube.com/watch?v=4jfsqzoApnU" label="https://www.youtube.com/watch?v=4jfsqzoApnU">
         <attvalues>
-          <attvalue for="0" value="NEW EPISODE 🐻‍❄️ The Mystery Guest 🫙🍓 (Episode 101) ❄️☃️ Masha and the Bear 2024 15 minutes" />
+          <attvalue for="0" value="Israel ‘must win every war’ | Along the Green Line: episode 2 16 minutes" />
           <attvalue for="1" value="1" />
+          <attvalue for="2" value="3" />
         </attvalues>
       </node>
-      <node id="https://www.youtube.com/watch?v=RM0wgDe6AlA" label="https://www.youtube.com/watch?v=RM0wgDe6AlA">
+      <node id="https://www.youtube.com/watch?v=43oZ0yUDG8E" label="https://www.youtube.com/watch?v=43oZ0yUDG8E">
         <attvalues>
-          <attvalue for="0" value="Diana Pretend Play with new Toy Cars 13 minutes, 43 seconds" />
+          <attvalue for="0" value="Gaza: ‘Clean it out then bring in something good’ | Along the Green Line: episode 3 16 minutes" />
           <attvalue for="1" value="2" />
+          <attvalue for="2" value="3" />
         </attvalues>
       </node>
-      <node id="https://www.youtube.com/watch?v=ExjBnfuPHBw" label="https://www.youtube.com/watch?v=ExjBnfuPHBw">
+      <node id="https://www.youtube.com/watch?v=y02xPRX6vCE" label="https://www.youtube.com/watch?v=y02xPRX6vCE">
         <attvalues>
-          <attvalue for="0" value="Diana and Toys from Goldfish 10 minutes, 6 seconds" />
+          <attvalue for="0" value="Freed Israeli hostage Mia Schem in first interview since her release from Hamas captivity in Gaza 30 minutes" />
           <attvalue for="1" value="3" />
+          <attvalue for="2" value="2" />
         </attvalues>
       </node>
-      <node id="https://www.youtube.com/watch?v=yWUkN4wyB0s" label="https://www.youtube.com/watch?v=yWUkN4wyB0s">
+      <node id="https://www.youtube.com/watch?v=xttfPD0Nkpc" label="https://www.youtube.com/watch?v=xttfPD0Nkpc">
         <attvalues>
-          <attvalue for="0" value="Nastya and dad staged a dance competition 30 minutes" />
+          <attvalue for="0" value="In captivity in Gaza with a 6 year old girl 31 minutes" />
           <attvalue for="1" value="4" />
+          <attvalue for="2" value="1" />
         </attvalues>
       </node>
-      <node id="https://www.youtube.com/watch?v=TCrjPGiJn5g" label="https://www.youtube.com/watch?v=TCrjPGiJn5g">
+      <node id="https://www.youtube.com/watch?v=PYIgV03_1uY" label="https://www.youtube.com/watch?v=PYIgV03_1uY">
         <attvalues>
-          <attvalue for="0" value="Barbie and Ken Adventure with Maria! 🎀👱‍♀️👦✨ 23 minutes" />
+          <attvalue for="0" value="The trauma of 9 year old Emily, who was released from Hamas captivity 17 minutes" />
           <attvalue for="1" value="5" />
+          <attvalue for="2" value="1" />
         </attvalues>
       </node>
-      <node id="https://www.youtube.com/watch?v=R0-DnwB765U" label="https://www.youtube.com/watch?v=R0-DnwB765U">
+      <node id="https://www.youtube.com/watch?v=zF5GRHi0K_4" label="https://www.youtube.com/watch?v=zF5GRHi0K_4">
         <attvalues>
-          <attvalue for="0" value="Roots 16 minutes" />
+          <attvalue for="0" value="‘Kill men, capture women’: Interrogation Video of 6 Hamas terrorists who invaded Israel on Oct 7 12 minutes, 48 seconds" />
           <attvalue for="1" value="6" />
+          <attvalue for="2" value="3" />
         </attvalues>
       </node>
-      <node id="https://www.youtube.com/watch?v=frYSLiq0g6c&amp;pp=0gcJCR0AztywvtLA" label="https://www.youtube.com/watch?v=frYSLiq0g6c&amp;pp=0gcJCR0AztywvtLA">
+      <node id="https://www.youtube.com/watch?v=ve0T0qzWLrM" label="https://www.youtube.com/watch?v=ve0T0qzWLrM">
         <attvalues>
-          <attvalue for="0" value="YouTube Channel Link: Dokończenie filmu p.t. Pierwiastki" />
-          <attvalue for="1" value="7" />
+          <attvalue for="0" value="Yuval Raphael's Story - Nova Music Festival Massacre Survivor - JIJ October 7 Survivors Project 14 minutes, 8 seconds" />
+          <attvalue for="1" value="19" />
+          <attvalue for="2" value="3" />
         </attvalues>
       </node>
-      <node id="https://www.youtube.com/watch?v=pzjYgB_NQS8" label="https://www.youtube.com/watch?v=pzjYgB_NQS8">
+      <node id="https://www.youtube.com/watch?v=2X0BkuWk5F8" label="https://www.youtube.com/watch?v=2X0BkuWk5F8">
         <attvalues>
-          <attvalue for="0" value="Build Amazing Pink Piggy House with Underground Pool for Three Little Pigs | DIY Miniature House 12 minutes, 49 seconds" />
-          <attvalue for="1" value="8" />
+          <attvalue for="0" value="קיבלתם דוח על חנייה? יכול להיות שאתם יכולים לקבל את הכסף חזרה 3 minutes, 14 seconds" />
+          <attvalue for="1" value="28" />
+          <attvalue for="2" value="4" />
         </attvalues>
       </node>
-      <node id="https://www.youtube.com/watch?v=y6Fo4i_pLyc" label="https://www.youtube.com/watch?v=y6Fo4i_pLyc">
+      <node id="https://www.youtube.com/watch?v=jr5Z4XErP7E" label="https://www.youtube.com/watch?v=jr5Z4XErP7E">
         <attvalues>
-          <attvalue for="0" value="Toy Learning Video for Toddlers - Learn Spanish Colors, Shapes, and Numbers with a Birthday Cake! 10 minutes, 1 second" />
-          <attvalue for="1" value="9" />
+          <attvalue for="0" value="העדות המביכה של שמוליק סילמן | תחקיר: בעלה של השרה, עסקת המיליונים – וההסתבכות 10 minutes, 23 seconds" />
+          <attvalue for="1" value="29" />
+          <attvalue for="2" value="4" />
         </attvalues>
       </node>
-      <node id="https://www.youtube.com/watch?v=G6L5YzyyLxw" label="https://www.youtube.com/watch?v=G6L5YzyyLxw">
+      <node id="https://www.youtube.com/watch?v=yqq4TNcwZ_E" label="https://www.youtube.com/watch?v=yqq4TNcwZ_E">
         <attvalues>
-          <attvalue for="0" value="Cookie Monster Missing Numbers Educational Video for Toddlers! 10 minutes, 33 seconds" />
-          <attvalue for="1" value="10" />
+          <attvalue for="0" value="שנה לכהונת טראמפ: מה הספיק לעשות הנשיא שטלטל את הבית הלבן? 6 minutes, 2 seconds" />
+          <attvalue for="1" value="30" />
+          <attvalue for="2" value="4" />
         </attvalues>
       </node>
-      <node id="https://www.youtube.com/watch?v=xECulSJhxj8" label="https://www.youtube.com/watch?v=xECulSJhxj8">
+      <node id="https://www.youtube.com/watch?v=aIFw_Hknz7s" label="https://www.youtube.com/watch?v=aIFw_Hknz7s">
         <attvalues>
-          <attvalue for="0" value="나스티아와바다 동물 장난감으로 바닷가 모험! 재미 모험 에 이 해변 5 minutes, 53 seconds" />
-          <attvalue for="1" value="11" />
+          <attvalue for="0" value="&quot;אתה רוצה להרוס לי את הקריירה?&quot; :השיחה בין רום ברסלבסקי לנסרין 3 minutes, 38 seconds" />
+          <attvalue for="1" value="34" />
+          <attvalue for="2" value="4" />
         </attvalues>
       </node>
-      <node id="https://www.youtube.com/watch?v=8LLqEnP26vM" label="https://www.youtube.com/watch?v=8LLqEnP26vM">
+      <node id="https://www.youtube.com/watch?v=y1-OIVEXTws" label="https://www.youtube.com/watch?v=y1-OIVEXTws">
         <attvalues>
-          <attvalue for="0" value="Nastya와 아빠 놀라움으로 풍선 터지는 3 minutes, 18 seconds" />
-          <attvalue for="1" value="12" />
+          <attvalue for="0" value="LIVE | Iran State TV Hacked: Exiled Prince’s Anti-Khamenei Message Interrupts Broadcasts | N18G 4 hours, 41 minutes" />
+          <attvalue for="1" value="39" />
+          <attvalue for="2" value="3" />
         </attvalues>
       </node>
-      <node id="https://www.youtube.com/watch?v=ZiP3A9HkzbI" label="https://www.youtube.com/watch?v=ZiP3A9HkzbI">
+      <node id="https://www.youtube.com/watch?v=SD6Tcoosu28" label="https://www.youtube.com/watch?v=SD6Tcoosu28">
         <attvalues>
-          <attvalue for="0" value="Nastya와 아빠는 셀카 박물관에서 노는 척 4 minutes, 1 second" />
-          <attvalue for="1" value="13" />
+          <attvalue for="0" value="LIVE: Trump Reiterates Greenland Claims, but Agrees to Talks | Vantage with Palki Sharma 59 minutes" />
+          <attvalue for="1" value="40" />
+          <attvalue for="2" value="0" />
+        </attvalues>
+      </node>
+      <node id="https://www.youtube.com/watch?v=hyBSu7V_tjI" label="https://www.youtube.com/watch?v=hyBSu7V_tjI">
+        <attvalues>
+          <attvalue for="0" value="West Asia on Edge: The US Military Buildup That Shook Iran | Vantage with Palki Sharma | N18G 1 hour, 4 minutes" />
+          <attvalue for="1" value="41" />
+          <attvalue for="2" value="0" />
+        </attvalues>
+      </node>
+      <node id="https://www.youtube.com/watch?v=PH6l1WchZxc" label="https://www.youtube.com/watch?v=PH6l1WchZxc">
+        <attvalues>
+          <attvalue for="0" value="Arnab's Ultimate Call-Out Of AR Rahman's Hypocrisy Over His Communal 'Bias' Claim 9 minutes, 33 seconds" />
+          <attvalue for="1" value="44" />
+          <attvalue for="2" value="0" />
+        </attvalues>
+      </node>
+      <node id="https://www.youtube.com/watch?v=fbeD_ShKLs8" label="https://www.youtube.com/watch?v=fbeD_ShKLs8">
+        <attvalues>
+          <attvalue for="0" value="Debate With Arnab: AR Rahman Stokes Huge Row With His Comment On 'Work' and Bollywood 53 minutes" />
+          <attvalue for="1" value="45" />
+          <attvalue for="2" value="0" />
+        </attvalues>
+      </node>
+      <node id="https://www.youtube.com/watch?v=Nz7hIeiPtZg" label="https://www.youtube.com/watch?v=Nz7hIeiPtZg">
+        <attvalues>
+          <attvalue for="0" value="Debate With Arnab: Real People. Real Stories. Real 'Love Jihad' Investigation 52 minutes" />
+          <attvalue for="1" value="46" />
+          <attvalue for="2" value="0" />
+        </attvalues>
+      </node>
+      <node id="https://www.youtube.com/watch?v=EbNcxsWgcb8" label="https://www.youtube.com/watch?v=EbNcxsWgcb8">
+        <attvalues>
+          <attvalue for="0" value="Debate With Arnab: Negligence ≠ Accident As Arnab Is Back With #ProgressForThePeople Episode 2 53 minutes" />
+          <attvalue for="1" value="47" />
+          <attvalue for="2" value="0" />
         </attvalues>
       </node>
     </nodes>
     <edges>
-      <edge source="https://www.youtube.com/watch?v=6cXFhrNGcVA" target="https://www.youtube.com/watch?v=gw2EYWXniZI" id="0">
+      <edge source="https://www.youtube.com/watch?v=AEiL_5h14pY" target="https://www.youtube.com/watch?v=4jfsqzoApnU" id="0">
         <attvalues>
-          <attvalue for="2" value="0" />
+          <attvalue for="3" value="0" />
         </attvalues>
       </edge>
-      <edge source="https://www.youtube.com/watch?v=gw2EYWXniZI" target="https://www.youtube.com/watch?v=RM0wgDe6AlA" id="1">
+      <edge source="https://www.youtube.com/watch?v=4jfsqzoApnU" target="https://www.youtube.com/watch?v=43oZ0yUDG8E" id="1">
         <attvalues>
-          <attvalue for="2" value="1" />
+          <attvalue for="3" value="1" />
         </attvalues>
       </edge>
-      <edge source="https://www.youtube.com/watch?v=RM0wgDe6AlA" target="https://www.youtube.com/watch?v=ExjBnfuPHBw" id="2">
+      <edge source="https://www.youtube.com/watch?v=43oZ0yUDG8E" target="https://www.youtube.com/watch?v=y02xPRX6vCE" id="2">
         <attvalues>
-          <attvalue for="2" value="2" />
+          <attvalue for="3" value="2" />
         </attvalues>
       </edge>
-      <edge source="https://www.youtube.com/watch?v=ExjBnfuPHBw" target="https://www.youtube.com/watch?v=yWUkN4wyB0s" id="3">
+      <edge source="https://www.youtube.com/watch?v=y02xPRX6vCE" target="https://www.youtube.com/watch?v=xttfPD0Nkpc" id="3">
         <attvalues>
-          <attvalue for="2" value="3" />
+          <attvalue for="3" value="20" />
         </attvalues>
       </edge>
-      <edge source="https://www.youtube.com/watch?v=yWUkN4wyB0s" target="https://www.youtube.com/watch?v=TCrjPGiJn5g" id="4">
+      <edge source="https://www.youtube.com/watch?v=y02xPRX6vCE" target="https://www.youtube.com/watch?v=PYIgV03_1uY" id="4">
         <attvalues>
-          <attvalue for="2" value="4" />
+          <attvalue for="3" value="26" />
         </attvalues>
       </edge>
-      <edge source="https://www.youtube.com/watch?v=TCrjPGiJn5g" target="https://www.youtube.com/watch?v=R0-DnwB765U" id="5">
+      <edge source="https://www.youtube.com/watch?v=xttfPD0Nkpc" target="https://www.youtube.com/watch?v=PYIgV03_1uY" id="5">
         <attvalues>
-          <attvalue for="2" value="5" />
+          <attvalue for="3" value="23" />
         </attvalues>
       </edge>
-      <edge source="https://www.youtube.com/watch?v=R0-DnwB765U" target="https://www.youtube.com/watch?v=frYSLiq0g6c&amp;pp=0gcJCR0AztywvtLA" id="6">
+      <edge source="https://www.youtube.com/watch?v=PYIgV03_1uY" target="https://www.youtube.com/watch?v=zF5GRHi0K_4" id="6">
         <attvalues>
-          <attvalue for="2" value="6" />
+          <attvalue for="3" value="24" />
         </attvalues>
       </edge>
-      <edge source="https://www.youtube.com/watch?v=frYSLiq0g6c&amp;pp=0gcJCR0AztywvtLA" target="https://www.youtube.com/watch?v=pzjYgB_NQS8" id="7">
+      <edge source="https://www.youtube.com/watch?v=PYIgV03_1uY" target="https://www.youtube.com/watch?v=xttfPD0Nkpc" id="7">
         <attvalues>
-          <attvalue for="2" value="7" />
+          <attvalue for="3" value="22" />
         </attvalues>
       </edge>
-      <edge source="https://www.youtube.com/watch?v=pzjYgB_NQS8" target="https://www.youtube.com/watch?v=y6Fo4i_pLyc" id="8">
+      <edge source="https://www.youtube.com/watch?v=PYIgV03_1uY" target="https://www.youtube.com/watch?v=ve0T0qzWLrM" id="8">
         <attvalues>
-          <attvalue for="2" value="8" />
+          <attvalue for="3" value="18" />
         </attvalues>
       </edge>
-      <edge source="https://www.youtube.com/watch?v=y6Fo4i_pLyc" target="https://www.youtube.com/watch?v=G6L5YzyyLxw" id="9">
+      <edge source="https://www.youtube.com/watch?v=PYIgV03_1uY" target="https://www.youtube.com/watch?v=2X0BkuWk5F8" id="9">
         <attvalues>
-          <attvalue for="2" value="9" />
+          <attvalue for="3" value="27" />
         </attvalues>
       </edge>
-      <edge source="https://www.youtube.com/watch?v=G6L5YzyyLxw" target="https://www.youtube.com/watch?v=xECulSJhxj8" id="10">
+      <edge source="https://www.youtube.com/watch?v=zF5GRHi0K_4" target="https://www.youtube.com/watch?v=y02xPRX6vCE" id="10">
         <attvalues>
-          <attvalue for="2" value="10" />
+          <attvalue for="3" value="25" />
         </attvalues>
       </edge>
-      <edge source="https://www.youtube.com/watch?v=xECulSJhxj8" target="https://www.youtube.com/watch?v=8LLqEnP26vM" id="11">
+      <edge source="https://www.youtube.com/watch?v=ve0T0qzWLrM" target="https://www.youtube.com/watch?v=y02xPRX6vCE" id="11">
         <attvalues>
-          <attvalue for="2" value="11" />
+          <attvalue for="3" value="19" />
         </attvalues>
       </edge>
-      <edge source="https://www.youtube.com/watch?v=8LLqEnP26vM" target="https://www.youtube.com/watch?v=ZiP3A9HkzbI" id="12">
+      <edge source="https://www.youtube.com/watch?v=2X0BkuWk5F8" target="https://www.youtube.com/watch?v=jr5Z4XErP7E" id="12">
         <attvalues>
-          <attvalue for="2" value="12" />
+          <attvalue for="3" value="28" />
+        </attvalues>
+      </edge>
+      <edge source="https://www.youtube.com/watch?v=jr5Z4XErP7E" target="https://www.youtube.com/watch?v=yqq4TNcwZ_E" id="13">
+        <attvalues>
+          <attvalue for="3" value="37" />
+        </attvalues>
+      </edge>
+      <edge source="https://www.youtube.com/watch?v=jr5Z4XErP7E" target="https://www.youtube.com/watch?v=aIFw_Hknz7s" id="14">
+        <attvalues>
+          <attvalue for="3" value="33" />
+        </attvalues>
+      </edge>
+      <edge source="https://www.youtube.com/watch?v=yqq4TNcwZ_E" target="https://www.youtube.com/watch?v=jr5Z4XErP7E" id="15">
+        <attvalues>
+          <attvalue for="3" value="36" />
+        </attvalues>
+      </edge>
+      <edge source="https://www.youtube.com/watch?v=yqq4TNcwZ_E" target="https://www.youtube.com/watch?v=y1-OIVEXTws" id="16">
+        <attvalues>
+          <attvalue for="3" value="38" />
+        </attvalues>
+      </edge>
+      <edge source="https://www.youtube.com/watch?v=aIFw_Hknz7s" target="https://www.youtube.com/watch?v=jr5Z4XErP7E" id="17">
+        <attvalues>
+          <attvalue for="3" value="34" />
+        </attvalues>
+      </edge>
+      <edge source="https://www.youtube.com/watch?v=y1-OIVEXTws" target="https://www.youtube.com/watch?v=SD6Tcoosu28" id="18">
+        <attvalues>
+          <attvalue for="3" value="39" />
+        </attvalues>
+      </edge>
+      <edge source="https://www.youtube.com/watch?v=SD6Tcoosu28" target="https://www.youtube.com/watch?v=hyBSu7V_tjI" id="19">
+        <attvalues>
+          <attvalue for="3" value="42" />
+        </attvalues>
+      </edge>
+      <edge source="https://www.youtube.com/watch?v=hyBSu7V_tjI" target="https://www.youtube.com/watch?v=SD6Tcoosu28" id="20">
+        <attvalues>
+          <attvalue for="3" value="41" />
+        </attvalues>
+      </edge>
+      <edge source="https://www.youtube.com/watch?v=hyBSu7V_tjI" target="https://www.youtube.com/watch?v=PH6l1WchZxc" id="21">
+        <attvalues>
+          <attvalue for="3" value="43" />
+        </attvalues>
+      </edge>
+      <edge source="https://www.youtube.com/watch?v=PH6l1WchZxc" target="https://www.youtube.com/watch?v=fbeD_ShKLs8" id="22">
+        <attvalues>
+          <attvalue for="3" value="44" />
+        </attvalues>
+      </edge>
+      <edge source="https://www.youtube.com/watch?v=fbeD_ShKLs8" target="https://www.youtube.com/watch?v=Nz7hIeiPtZg" id="23">
+        <attvalues>
+          <attvalue for="3" value="45" />
+        </attvalues>
+      </edge>
+      <edge source="https://www.youtube.com/watch?v=Nz7hIeiPtZg" target="https://www.youtube.com/watch?v=EbNcxsWgcb8" id="24">
+        <attvalues>
+          <attvalue for="3" value="48" />
+        </attvalues>
+      </edge>
+      <edge source="https://www.youtube.com/watch?v=EbNcxsWgcb8" target="https://www.youtube.com/watch?v=Nz7hIeiPtZg" id="25">
+        <attvalues>
+          <attvalue for="3" value="47" />
         </attvalues>
       </edge>
     </edges>
