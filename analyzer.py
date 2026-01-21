@@ -40,14 +40,23 @@ class EchoChamberAnalyzer:
     def cluster_videos(self, n_clusters=None):
         print("Clustering videos...")
 
+        num_samples = len(self.df)
+
+        # 🚨 HARD SAFETY CHECK
+        if num_samples < 2:
+            raise ValueError("Not enough videos to perform clustering.")
+
         # 🔁 ADAPTIVE CLUSTER COUNT
         if n_clusters is None:
             n_clusters = max(
-                2,                          # KMeans minimum
-                min(10, len(self.df) // 3)  # scale with data size
+                2,                          # minimum meaningful clusters
+                min(10, num_samples // 3)   # scale with data size
             )
 
-        print(f"Using {n_clusters} semantic clusters")
+        # 🔑 FINAL SAFETY CAP (THIS FIXES YOUR ERROR)
+        n_clusters = min(n_clusters, num_samples)
+
+        print(f"Using {n_clusters} semantic clusters (from {num_samples} videos)")
 
         kmeans = KMeans(
             n_clusters=n_clusters,
@@ -65,6 +74,7 @@ class EchoChamberAnalyzer:
         )
 
         return self.df["cluster"]
+
 
 
     def visualize_clusters(self, save_path):
